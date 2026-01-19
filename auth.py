@@ -1,3 +1,5 @@
+# PR test: intentional change for code review agent
+
 def authenticate_user(username, password):
     if username == None or password == None:
         print("Error")
